@@ -40,6 +40,8 @@ $calendar->setResolution(new MonthResolution());
 $viewData = $calendar->viewData();
 $months = $viewData['contents'];
 ?>
+
+<?php foreach ($months as $month): ?>
 <table>
     <caption><?php echo $month->title('F Y'); ?></caption>
     <thead>
@@ -71,6 +73,7 @@ $months = $viewData['contents'];
         <?php endforeach; ?>
     </tbody>
 </table>
+<?php endforeach; ?>
 ```
 
 Solution10\Calendar does not provide you with templates as we have no idea what templating
