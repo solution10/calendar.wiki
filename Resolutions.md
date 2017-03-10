@@ -15,7 +15,7 @@ month, and set whether to display "overflow" days. But let's start simple.
 ### Single Month View:
 
 ```php
-$calendar = Solution10\Calendar\Calender(new DateTime('now'));
+$calendar = new Solution10\Calendar\Calendar(new DateTime('now'));
 
 // Add in the month resolution:
 $calendar->setResolution(new Solution10\Calendar\MonthResolution());
@@ -37,7 +37,7 @@ displays for the current month. So you'll end up with something like:
 You might want to show months either side of the current month. Easy peasy!
 
 ```php
-$calendar = Solution10\Calendar\Calender(new DateTime('now'));
+$calendar = new Solution10\Calendar\Calendar(new DateTime('now'));
 
 // Add in the month resolution:
 $calendar->setResolution(new Solution10\Calendar\MonthResolution(1, 2));
@@ -57,7 +57,7 @@ You can tell the resolution whether you care about these days or not with the th
 parameter:
 
 ```php
-$calendar = Solution10\Calendar\Calender(new DateTime('now'));
+$calendar = new Solution10\Calendar\Calendar(new DateTime('now'));
 
 // One month either side and we do care about overflows.
 $calendar->setResolution(new Solution10\Calendar\MonthResolution(1, 1, true));
