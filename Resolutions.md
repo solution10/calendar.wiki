@@ -18,7 +18,7 @@ month, and set whether to display "overflow" days. But let's start simple.
 $calendar = new Solution10\Calendar\Calendar(new DateTime('now'));
 
 // Add in the month resolution:
-$calendar->setResolution(new Solution10\Calendar\MonthResolution());
+$calendar->setResolution(new Solution10\Calendar\Resolution\MonthResolution());
 ```
 
 By default, the MonthResolution does not display overflow days, and only
