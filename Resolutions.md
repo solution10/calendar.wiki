@@ -60,7 +60,7 @@ parameter:
 $calendar = new Solution10\Calendar\Calendar(new DateTime('now'));
 
 // One month either side and we do care about overflows.
-$calendar->setResolution(new Solution10\Calendar\MonthResolution(1, 1, true));
+$calendar->setResolution(new Solution10\Calendar\Resolution\MonthResolution(1, 1, true));
 ```
 
 **NOTE**: The overflow days setting is really there as a hint for your view renderer,
@@ -72,7 +72,7 @@ it doesn't actually affect the data you get back from the Resolution.
 $calendar = Solution10\Calendar\Calender(new DateTime('now'));
 
 // One month either side and we do care about overflows.
-$calendar->setResolution(new Solution10\Calendar\MonthResolution(1, 1));
+$calendar->setResolution(new Solution10\Calendar\Resolution\MonthResolution(1, 1));
 
 $viewData = $calendar->viewData();
 
